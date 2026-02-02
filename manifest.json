@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Arbitrage Bet Finder",
+  "version": "1.0.0",
+  "description": "Find arbitrage opportunities across betting sites",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Arbitrage Bet Finder"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": []
+}
